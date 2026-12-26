@@ -70,6 +70,14 @@
     margin-bottom: 1.25rem;
 }
 
+.app-hero-logo {
+    width: 400px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin-bottom: 1.25rem;
+}
+
 .app-badge {
     display: inline-block;
     background: #4da6ff;
@@ -321,6 +329,12 @@
     .app-hero {
         grid-template-columns: 1fr;
         text-align: center;
+    }
+
+    .app-hero-logo {
+        width: 280px;
+        margin-left: auto;
+        margin-right: auto;
     }
 
     .app-hero-icon {
